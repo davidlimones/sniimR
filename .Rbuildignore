@@ -1,0 +1,6 @@
+^LICENSE\.md$
+^VALIDACION\.md$
+^PROPUESTA_INTEGRACION\.md$
+^.*\.Rproj$
+^\.Rproj\.user$
+^validacion$

@@ -1,0 +1,172 @@
+
+
+<html>
+
+<head>
+<title> SNIIM Selecciona Huevo</title>
+<LINK REL=StyleSheet HREF="/estilo.css" type="text/css">
+</HEAD>
+<BODY bgcolor="#FFFFFF">
+<table width="100%" border="0" cellpadding="2" cellspacing="1" bordercolor="#CCCCCC">
+  <form action="lucas3.asp" method="POST">
+    <tr> 
+      <td width="100%" class=encabezado> Mercados Nacionales Pecuarios</td>
+    </tr>
+    <tr valign="top"> 
+      <td height="22" class=Subencabezado> <font size="3"><span class=subencabezado> Huevo</span></font></td>
+    </tr>
+    
+  </form>
+</table>
+<table border=0 cellspacing=0 cellpadding=3 cols=3 width="100%">
+  <td width="37%"> <table border=0 cellspacing=0 cellpadding=3 cols=3 width="75%">
+      <tr> 
+        <td class=encabACT> Esta información se actualiza semanalmente (los miércoles)</td>
+      </tr>
+    </table></td>
+  </tr>
+</table>
+
+<form name="forma" action="Hue.asp" method="post">
+<table border=0 cellpadding=0>
+
+<TR>
+<TD align="center" colspan="7"><font color="red" size="2"><b>Próximamente: Mercado "Adolfo López Mateos" de Cuernavaca, Morelos.</b></font></TD>
+</TR>
+<TR>
+<TD align="center" colspan="2">&nbsp;</TD>
+</TR>
+
+<tr><td class=Sel> Producto:</td>
+<td colspan=7 class=SelLis>
+<select name="prod">
+<option selected value=0> Todos
+<option value=H01>Huevo blanco
+<option value=H02>Huevo rojo
+</select></td></tr>
+
+<tr><td class=Sel> Centro Mayorista:</td>
+<td colspan=7 class=SelLis>
+<select name="destino">
+<option selected value=0> Todos
+<option value=11>AGS: Central de Abasto de Aguascalientes
+<option value=10>AGS: Centro Comercial Agropecuario de Aguascalientes
+<option value=33>BC: Mercado de Abasto de Tijuana
+<option value=330>BCS: Diversos Establecimientos
+<option value=20>BCS: Unión de Comerciantes de La Paz
+<option value=40>CAMP: Mercado "Pedro Sainz de Baranda", Campeche
+<option value=50>COAH: Central de Abasto de La Laguna, Torreón
+<option value=80>COL: Centros de distribución de Colima
+<option value=70>CHIAPAS: Central de Abasto de Tuxtla Gutiérrez
+<option value=61>CHIHUAHUA: Central de Abasto de Chihuahua
+<option value=100>DF: Central de Abasto de Iztapalapa D.F.
+<option value=102>DGO: Central de Abasto "Francisco Villa"
+<option value=101>DGO: Centro de Distribución y Abasto de Gómez Palacios
+<option value=121>GRO: Central de Abastos de Acapulco
+<option value=110>GTO: Central de Abasto de León
+<option value=111>GTO: Módulo de Abasto Irapuato
+<option value=130>HGO: Central de Abasto de Pachuca
+<option value=140>JAL: Mercado de Abasto de Guadalajara
+<option value=151>MEX: Central de Abasto de Ecatepec
+<option value=150>MEX: Central de Abasto de Toluca
+<option value=160>MICH: Mercado de Abasto de Morelia
+<option value=170>MOR: Central de Abasto de Cuautla
+<option value=172>MOR: Mercado "Adolfo López Mateos" de Cuernavaca
+<option value=180>NAY: Mercado de abasto 
+<option value=181>NAY: Nayarabastos de Tepic
+<option value=191>NL: Central de Abasto de Guadalupe, Nvo. León
+<option value=190>NL: Mercado de Abasto "Estrella" de San Nicolás de los Garza
+<option value=192>NL: Mercado de Abasto de Santa Catarina
+<option value=200>OAX: Módulo de Abasto de Oaxaca
+<option value=210>PUE: Central de Abasto de Puebla
+<option value=230>Q.R. Mercado de Chetumal, Quintana Roo
+<option value=231>Q.R. Módulo de Abasto de Cancún
+<option value=220>QUERETARO: Mercado de Abasto de Querétaro
+<option value=250>SIN: Central de Abasto de Culiacán
+<option value=240>SLP: Centro de Abasto de San Luis Potosí
+<option value=261>SON: Central de Abasto de Cd. Obregón
+<option value=260>SON: Mercado de Abasto "Francisco I. Madero" de Hermosillo
+<option value=270>TAB: Central de Abasto de Villahermosa
+<option value=280>TAMPS: Módulo de Abasto de Tampico, Madero y Altamira
+<option value=307>VER: Centros Mayoristas de Xalapa
+<option value=306>VER: Mercado Malibrán
+<option value=310>YUC: Central de Abasto de Mérida
+<option value=320>ZAC: Mercado de Abasto de Zacatecas
+</select></td></tr>
+<tr>
+<TD class=Sel> Búsqueda por semana:</TD>
+
+<TD class=SelLis><SELECT NAME="sem">
+<OPTION VALUE="0"> Todas
+<OPTION VALUE="1">1era
+<OPTION VALUE="2">2da
+<OPTION selected VALUE="3">3era
+<OPTION VALUE="4">4ta
+<OPTION VALUE="5">5a
+</SELECT>
+
+<TD class=SelLis> de <SELECT NAME="mes">
+
+<OPTION VALUE="01">Enero
+<OPTION VALUE="02">Febrero
+<OPTION VALUE="03">Marzo
+<OPTION VALUE="04">Abril
+<OPTION VALUE="05">Mayo
+<OPTION VALUE="06">Junio
+<OPTION VALUE="07">Julio
+<OPTION VALUE="08">Agosto
+<OPTION VALUE="09">Septiembre
+<OPTION VALUE="10">Octubre
+<OPTION selected VALUE="11">Noviembre
+<OPTION VALUE="12">Diciembre
+</select></td>
+<TD class=SelLis> del <SELECT NAME="anio">
+
+<OPTION VALUE="2000">2000
+<OPTION VALUE="2001">2001
+<OPTION VALUE="2002">2002
+<OPTION VALUE="2003">2003
+<OPTION VALUE="2004">2004
+<OPTION VALUE="2005">2005
+<OPTION VALUE="2006">2006
+<OPTION VALUE="2007">2007
+<OPTION VALUE="2008">2008
+<OPTION VALUE="2009">2009
+<OPTION VALUE="2010">2010
+<OPTION VALUE="2011">2011
+<OPTION VALUE="2012">2012
+<OPTION VALUE="2013">2013
+<OPTION VALUE="2014">2014
+<OPTION VALUE="2015">2015
+<OPTION VALUE="2016">2016
+<OPTION VALUE="2017">2017
+<OPTION VALUE="2018">2018
+<OPTION VALUE="2019">2019
+<OPTION VALUE="2020">2020
+<OPTION VALUE="2021">2021
+<OPTION VALUE="2022">2022
+<OPTION VALUE="2023">2023
+<OPTION VALUE="2024">2024
+<OPTION VALUE="2025">2025
+<OPTION selected VALUE="2026">2026
+</select>
+</td>
+<td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
+</tr>
+    <tr>
+        <td class=Sel> Registros por página:</td>
+        <td class=SelLis colspan=3><select name="RegPag" size="1">
+        <option value=25>25
+		<option value=50>50
+		<option selected value=100>100
+		<option value=500>500
+		<option value=1000>1000
+	</select></td>
+    </tr>
+</table>
+<center><input type="image" src="/abus.gif" border=0 value="Buscar">
+ &nbsp; <a href="JavaScript:history.go(-1);"><img src="/areg.gif" border=0></a>
+</center>
+</form>
+</BODY>
+</HTML>

@@ -1,0 +1,36 @@
+Package: sniimR
+Title: Precios al Mayoreo del SNIIM de la Secretaría de Economía
+Version: 0.1.0
+Authors@R:
+    person(given  = "David",
+           family = "Limones",
+           email  = "david.limones.1808@gmail.com",
+           role   = c("aut", "cre"))
+Description: Descarga y limpia los precios públicos al mayoreo del Sistema
+    Nacional de Información e Integración de Mercados (SNIIM) de la
+    Secretaría de Economía de México, que no tiene API: frutas y hortalizas
+    (desde 1998) y productos pecuarios (huevo, pollo y carne en canal de res
+    y de cerdo, desde 2000). Lee los catálogos de productos, orígenes y
+    destinos de los formularios del sitio, guarda cada consulta mensual en
+    una caché local para no repetirla, espera entre consultas y reintenta con
+    pausas largas cuando el servidor se satura. Incluye un índice mensual
+    encadenado de Jevons con un dato parcial de los primeros días del mes.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Language: es
+URL: https://github.com/davidlimones/sniimR
+BugReports: https://github.com/davidlimones/sniimR/issues
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.2
+Depends:
+    R (>= 4.0.0)
+Imports:
+    curl,
+    xml2,
+    stats,
+    tools,
+    utils
+Suggests:
+    testthat (>= 3.0.0),
+    withr
+Config/testthat/edition: 3

@@ -1,0 +1,10 @@
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+.DS_Store
+*.Rcheck/
+sniimR_*.tar.gz
+# notas internas de la tesis (rutas del proyecto); no se publican
+VALIDACION.md
+PROPUESTA_INTEGRACION.md
